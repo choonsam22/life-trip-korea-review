@@ -29,7 +29,7 @@
 | SCR-19 Settings · 편안한 재생 | 부분 구현 | 음소거·음량·자막·언어·시스템 모션 설정·절약 모드 A·F | 개인정보 설정, 실제 기기·200% 확대·스크린리더 검증 → 화면과 선택 유지 |
 | SCR-20 Admin · 안전한 게시 | 부분 구현 | 작성 JSON·검증·불변 로컬 게시 G; 운영 UI 없음 | 작성·검토·게시 역할과 변경 diff/롤백 → 승인하지 않은 버전 차단, 과거 저장 재검증 |
 
-화면 증거 A는 HTML (내부 근거 `public/index.html`)·장면과 패널 (내부 근거 `public/client.js`), B는 일정 데이터 (내부 근거 `content/seoul-itinerary.json`)·동선의 출처 (내부 근거 `docs/design/seoul-first-itinerary.md`), C는 서울 노드 (내부 근거 `content/seoul.json`)·게임 규칙 시험 (내부 근거 `tests/game.test.js`)이다. D는 수첩 화면 (내부 근거 `public/trip-book.js`)·별도 일정 모바일 시험 (내부 근거 `tests/itinerary-browser.test.js`), E는 저장·원장 (내부 근거 `src/store.js`)·API (내부 근거 `src/server.js`), F는 재생기 (내부 근거 `public/scene-player.js`)·브라우저 시험 (내부 근거 `tests/browser.test.js`), G는 검증·게시 (내부 근거 `src/content.js`)다.
+화면 증거 A는 HTML·장면과 패널, B는 일정 데이터·동선의 출처, C는 서울 노드·게임 규칙 시험이다. D는 수첩 화면·별도 일정 모바일 시험, E는 저장·원장·API, F는 재생기·브라우저 시험, G는 검증·게시다.
 
 기본 화면 **Journey**는 진행 중인 노드·다음 목표·무료 선택을 한 손으로 제공한다. **Map**은 초보자에게 지금 가능한 두 곳과 예상 비용·시간을 먼저, 상세 편집은 기존 수첩에서 제공하는 설계가 적합하다. **Passport**는 어느 날 어떤 선택으로 얻었는지 돌려보는 기존 패널을 확장한다. **Life**는 관계 의뢰·창작 활동을 실제로 수락할 수 있을 때 연결한다. **Shop**은 첫 무료 엔딩에서 준비된 별도 에피소드 미리보기로 연결한다. 다음 구현에서 모든 진입점은 동일한 서버 상태·버전·권한을 읽고 현재 장면으로 복귀한다. 출시 전 사용자가 누를 수 있는 메뉴에는 작동하는 목적지가 있어야 한다.
 
@@ -47,11 +47,11 @@
 | Content Repository | contentRegistry가 검증된 JSON을 버전 고정·캐싱, 전역 current 하나 | 도시별 live version과 카탈로그 필요. 기존 journey는 도시별 게시 순서와 무관하게 고정 버전 복원 |
 | Media Repository | manifest·소스 레지스트리, server가 파일 권한, scene-player가 폴백 처리. GCP 개발용 보관 어댑터 있음 | 비공개 원판·공개 무료 변형·보호 유료 변형 분리, 해시·권리·승인 범위·삭제/버전 정책에 따라 배포 |
 
-코드 경계는 실제 파일에서 확인할 수 있다. 게임·스토리 (내부 근거 `src/engine.js`) · 이동 (내부 근거 `src/itinerary.js`) · 촬영 의뢰 (내부 근거 `src/photography.js`) · 거래·저장 (내부 근거 `src/store.js`) · API (내부 근거 `src/server.js`) · 콘텐츠 저장소 (내부 근거 `src/content.js`) · 미디어 목록 (내부 근거 `content/media.json`) · 개발용 보관 어댑터 (내부 근거 `scripts/gcp-media.js`)
+코드 경계는 실제 파일에서 확인할 수 있다. 게임·스토리 · 이동 · 촬영 의뢰 · 거래·저장 · API · 콘텐츠 저장소 · 미디어 목록 · 개발용 보관 어댑터
 
 ## 3. 현재 DB와 T-02 대조
 
-검사한 **로컬 데모 DB**의 SQLite STRICT 테이블 6개는 journeys, receipts, wallet_ledger, entitlements, travel_books, travel_slots다. journey 소유 키는 쿠키에서 얻은 게스트 식별자 또는 내부 회차 ID다. 게임 저장과 별도로 관찰 도구가 field_sessions를 쓴다. 현재 PRAGMA foreign_keys, WAL, busy_timeout과 BEGIN IMMEDIATE를 사용한다. 수행되는 DDL과 저장 (내부 근거 `src/store.js`) · 관찰 도구 (내부 근거 `scripts/playtest.js`) · 저장·격리·동시성 시험 (내부 근거 `tests/trip-book.test.js`)
+검사한 **로컬 데모 DB**의 SQLite STRICT 테이블 6개는 journeys, receipts, wallet_ledger, entitlements, travel_books, travel_slots다. journey 소유 키는 쿠키에서 얻은 게스트 식별자 또는 내부 회차 ID다. 게임 저장과 별도로 관찰 도구가 field_sessions를 쓴다. 현재 PRAGMA foreign_keys, WAL, busy_timeout과 BEGIN IMMEDIATE를 사용한다. 수행되는 DDL과 저장 · 관찰 도구 · 저장·격리·동시성 시험
 
 | PRD의 실제 모델명 | 상태 | 저장 매체·현재 증거 | 부족한 것과 완료 판정 |
 |---|---|---|---|
@@ -82,14 +82,14 @@
 
 ### 전환 순서와 판단 근거
 
-1. 현재 장점은 키 없이 즉시 로컬 실행하고, 같은 시드 상태로 규칙·미디어·재시도를 재현하는 데 있다. Node 서버와 브라우저가 함께 배포되며 읽을 코드가 적다. 반면 파일 DB는 여러 Cloud Run 인스턴스의 동시 저장에 쓸 수 없다. node --check와 콘텐츠 검증은 정적 타입 검사 범위를 제공하지 않는다. [설계 결정](DECISIONS.md) · 현재 명령 (내부 근거 `package.json`)
+1. 현재 장점은 키 없이 즉시 로컬 실행하고, 같은 시드 상태로 규칙·미디어·재시도를 재현하는 데 있다. Node 서버와 브라우저가 함께 배포되며 읽을 코드가 적다. 반면 파일 DB는 여러 Cloud Run 인스턴스의 동시 저장에 쓸 수 없다. node --check와 콘텐츠 검증은 정적 타입 검사 범위를 제공하지 않는다. [설계 결정](DECISIONS.md) · 현재 명령
 2. 저장 변경 전 현재와 예전 서울 판본, 부산 샘플, 계정 연결 전 게스트·회차 두 개의 기대값을 고정한다. 저장 경계에서 동일 테스트를 SQLite와 격리된 PostgreSQL에 실행한다. users / profiles, journeys / wallets, wallet_transactions / action_requests, player_collectibles / entitlements를 분리하고 유일 키와 FK를 건다. 먼저 재시도·경합·원장합·구버전 복원을 일치시킨다. 기술 선택은 여기서 실제 동작 차이로 판단한다.
 3. 인증 연결 때 서버가 게스트 소유권을 증명하고, 계정 누적 수집·구매권한과 여행별 기록을 한 번만 합친다. 충돌·실패 시 원래 두 상태를 복구하고 다른 사람의 수첩을 열 수 없는지 시험한다. 결제 계약/배포와 분리된 로컬 단계다.
-4. 그 뒤 승인된 개발/staging에서 Cloud Run→Cloud SQL 저장, 비공개 원판→검수한 Cloud Storage·CDN 변형, 동의한 이벤트→분석 저장소 순으로 연결한다. 지역·비용 한도·권리·스토리지 가시성·백업 복구·API 지연을 실제로 측정한 뒤 운영을 결정한다. 현재 GCP 개발 증거와 운영 전제는 별도 기록에 있다. GCP 개발 기록 (내부 근거 `docs/GCP_DEVELOPMENT.md`)
+4. 그 뒤 승인된 개발/staging에서 Cloud Run→Cloud SQL 저장, 비공개 원판→검수한 Cloud Storage·CDN 변형, 동의한 이벤트→분석 저장소 순으로 연결한다. 지역·비용 한도·권리·스토리지 가시성·백업 복구·API 지연을 실제로 측정한 뒤 운영을 결정한다. 현재 GCP 개발 증거와 운영 전제는 별도 기록에 있다. GCP 개발 기록
 
 ## 4. 두 번째 도시의 실행 증거
 
-실제 부산의 운임·장소를 주장하지 않는 가상 부두 4노드, 2장소, 1명, 1의뢰, 1수집품이다. 기존 데모 삽화 2개를 재사용했다. 임시 폴더의 콘텐츠·DB를 사용하고, 일반 게임 HTTP·UI로 시작했다. 실행 시 원본 서울 팩·엔진·배포 미디어를 편집하지 않았다. fixture (내부 근거 `tests/fixtures/busan-sample.json`) · HTTP 및 재시작 테스트 (내부 근거 `tests/city-pack.test.js`) · 390×844 Edge 모바일 테스트 (내부 근거 `tests/browser.test.js`)
+실제 부산의 운임·장소를 주장하지 않는 가상 부두 4노드, 2장소, 1명, 1의뢰, 1수집품이다. 기존 데모 삽화 2개를 재사용했다. 임시 폴더의 콘텐츠·DB를 사용하고, 일반 게임 HTTP·UI로 시작했다. 실행 시 원본 서울 팩·엔진·배포 미디어를 편집하지 않았다. fixture · HTTP 및 재시작 테스트 · 390×844 Edge 모바일 테스트
 
 | 직접 확인한 경로 | 동작 |
 |---|---|
