@@ -2,10 +2,18 @@
   "schema_version": 1,
   "plan_version": "seoul-production-2.0",
   "release": {
-    "audit_id": "seoul-production-2.0.phase0.1",
-    "game_version": "seoul-1.8.0",
-    "game_commit": "2914ab2a8771c7632865f28cbcf794fe8158cb0d",
-    "date": "2026-12-05"
+    "audit_id": "seoul-production-2.0.phase1.1",
+    "game_version": "seoul-1.9.0",
+    "game_commit": "12d7a09af874801afc8627ea4a1660eda4a5913f",
+    "date": "2026-12-12",
+    "highlights": [
+      "G-D24",
+      "UI06",
+      "G-D27",
+      "G-D28",
+      "G-D30",
+      "G-D40"
+    ]
   },
   "categories": {
     "story": "스토리·대사",
@@ -74,26 +82,26 @@
   "metrics": {
     "total": 258,
     "design_approved": 0,
-    "implemented": 5,
-    "verified": 5,
+    "implemented": 6,
+    "verified": 6,
     "accepted": 0,
     "design": {
-      "reviewed": 155,
-      "draft": 103
+      "reviewed": 157,
+      "draft": 101
     },
     "status": {
-      "in_progress": 120,
+      "in_progress": 119,
       "deferred": 5,
       "todo": 128,
-      "verified": 5
+      "verified": 6
     },
     "classification": {
-      "partial": 103,
+      "partial": 102,
       "deferred": 5,
       "new": 100,
       "review_gap": 18,
       "missing": 27,
-      "existing": 5
+      "existing": 6
     }
   },
   "category_metrics": {
@@ -162,7 +170,8 @@
       "verified": 0,
       "accepted": 0,
       "design": {
-        "draft": 24
+        "draft": 23,
+        "reviewed": 1
       },
       "status": {
         "in_progress": 11,
@@ -200,7 +209,8 @@
       "verified": 0,
       "accepted": 0,
       "design": {
-        "draft": 20
+        "draft": 19,
+        "reviewed": 1
       },
       "status": {
         "todo": 17,
@@ -275,21 +285,21 @@
     "ui": {
       "total": 11,
       "design_approved": 0,
-      "implemented": 3,
-      "verified": 3,
+      "implemented": 4,
+      "verified": 4,
       "accepted": 0,
       "design": {
         "reviewed": 11
       },
       "status": {
-        "verified": 3,
-        "in_progress": 6,
+        "verified": 4,
+        "in_progress": 5,
         "todo": 2
       },
       "classification": {
-        "existing": 3,
+        "existing": 4,
         "review_gap": 1,
-        "partial": 5,
+        "partial": 4,
         "missing": 2
       }
     },
@@ -365,13 +375,14 @@
     "voice": {
       "intentional_silence": 4,
       "unmade": 17,
-      "partial": 3
+      "partial": 2,
+      "verified_local": 1
     },
     "ambience": {
       "verified_local": 3,
       "partial": 4,
-      "reference_only": 2,
-      "unmade": 15
+      "reference_only": 3,
+      "unmade": 14
     },
     "sfx": {
       "partial": 4,
@@ -521,7 +532,7 @@
         "AC-03",
         "T-03"
       ],
-      "public_summary": "세 숙소와 무료 노상 휴식이 열린다. 무료 숙박 예약 및 이후 박수별 배정은 별도다."
+      "public_summary": "세 숙소 중 하나를 고르면 그 방에서 다음 아침을 맞는다. 무료로 길가에서 쉬었다면 밤에는 여행자 쉼방을 이용한다. 연박 배정은 남았다."
     },
     "G-D11": {
       "title": "게스트하우스 · 유나",
@@ -593,7 +604,7 @@
         "AC-03",
         "T-03"
       ],
-      "public_summary": "숙소를 선택하지 않고 무료 휴식 후 시장·편의점·골목으로 갈 수 있다."
+      "public_summary": "숙소 예약을 미룬 채 무료로 쉬고 시장·편의점·골목으로 갈 수 있다. 밤에는 무료 쉼방을 배정한다. 다른 숙소로 바꾸는 선택은 남았다."
     },
     "G-D15": {
       "title": "카페 약속 · 지우",
@@ -780,7 +791,7 @@
         "AC-04",
         "T-03"
       ],
-      "public_summary": "직접 구도를 맞추고 셔터를 눌러 인화물을 전달하면 고정 1만 게임원을 받는다. 점수별 의뢰 수입은 없다."
+      "public_summary": "구도를 맞춰 촬영한 뒤 사진을 건네면 10,000 게임원과 18 XP를 한 번 받는다. 철회하면 지급하지 않는다. 구도별 점수와 차등 수입은 남았다."
     },
     "G-D25": {
       "title": "익선동 탐험",
@@ -840,7 +851,7 @@
         "AC-04",
         "T-03"
       ],
-      "public_summary": "저녁에 사진 전달·개울·스케치를 기억한다. 별도 야간 인화 상품은 없다."
+      "public_summary": "지우가 상인의 손목, 청계천 물빛, 다리 그림자 중 하나를 말한다. 오후에 한 행동에 따라 한국어 음성과 영·한 자막이 바뀐다. 특별 야간 의뢰는 기획 단계다."
     },
     "G-D28": {
       "title": "무료 저녁 이야기",
@@ -860,7 +871,7 @@
         "AC-04",
         "T-03"
       ],
-      "public_summary": "지우를 돕거나 걸어서 무료로 첫날을 마칠 수 있다. 새 가족사진의 저녁 대사는 후속이다."
+      "public_summary": "지우와의 저녁을 마친 뒤 골목에서 90분을 보내며 밤 사진을 남기거나 40분 만에 숙소에 돌아가 쉴 수 있다. 파란 우산 가족사진 이야기는 남았다."
     },
     "G-D29": {
       "title": "야간 인화 의뢰",
@@ -897,7 +908,7 @@
         "AC-06",
         "T-03"
       ],
-      "public_summary": "하루를 기록해 저장하고 다음 아침 입구로 간다. 박수별 숙박 결산·조식은 없다."
+      "public_summary": "묵기로 한 게스트하우스·한옥·호텔 또는 무료 쉼방에서 하루를 기록한다. 일기를 덮고 잠들면 다음 날 07:00에 같은 숙소에서 체력이 100이 된다."
     },
     "G-D40": {
       "title": "Day 2 아침",
@@ -915,7 +926,7 @@
         "G-04",
         "T-03"
       ],
-      "public_summary": "다음 아침 입구에서 세이브를 연다. 둘째 날 선택과 돌아다닐 활동은 없다."
+      "public_summary": "무료로 한 줄을 적거나 물을 마시면 07:05 또는 07:10이다. 누구나 체크아웃할 수 있다. 2·3박으로 시장을 거쳤다면 전날 행동에 맞춘 지우의 메시지가 책갈피에 남는다. 둘째 날 목적지 탐험은 남았다."
     },
     "G-D41": {
       "title": "경복궁·북촌",
@@ -1388,7 +1399,7 @@
         "AC-01",
         "T-03"
       ],
-      "public_summary": "첫날 여권과 무료 종료를 볼 수 있다. 전 일정 정산·선택 공유 카드와 렌더 상품은 없다."
+      "public_summary": "첫날과 이튿날 아침에 무료로 여행을 닫고 여권을 다시 볼 수 있다. 여러 날의 결산과 공유 카드·개인 여행 필름은 남았다."
     },
     "G-END1": {
       "title": "무료 여행 기록",
@@ -2737,7 +2748,7 @@
         "S-02",
         "G-06"
       ],
-      "public_summary": "기존 상인이 딸에게 보낸 손목 사진을 저녁에 지우가 기억한다. 별도 순자 의뢰의 세 구도와 회상은 새 대본이다."
+      "public_summary": "상인이 딸에게 보낸 손목 사진을 지우가 저녁에 언급한다. 다음 날 내 인화 뒷면에 한 줄을 쓸 수 있다. 순자 의뢰는 다른 이야기로 남아 있다."
     },
     "E10-Q": {
       "title": "사라지기 전에 남기는 것 · 체험 구현",
@@ -2760,7 +2771,7 @@
         "G-09",
         "AC-04"
       ],
-      "public_summary": "기존 의뢰는 인도할 때 10,000 게임원과 XP 18을 한 번 준다. 새 세 구도·점수별 수익·낮은 점수 경로는 미구현이다."
+      "public_summary": "손목 사진을 건네면 10,000 게임원과 18 XP가 표시된다. 중복 지급을 막고 거절·재촬영을 지원한다. 세 구도와 점수별 보상은 남았다."
     },
     "E10-I": {
       "title": "사라지기 전에 남기는 것 · 이미지",
@@ -2822,7 +2833,7 @@
         "A-04",
         "Q-03"
       ],
-      "public_summary": "시범·셔터·전달·산책에서 의도적으로 단발/무음을 쓴다. 새 노점의 장소 전용 현장 수음은 없다. 시범 접촉은 26/24초, 합성 어택 1.083500초. 192ms 셔터는 촬영 입력 소유이며 독립 두 경로 검수에서 15/19ms 시작과 산책에서 이 폴리 0회가 확인됐다."
+      "public_summary": "시범·셔터·전달·산책에서 의도적으로 단발/무음을 쓴다. 새 노점의 장소 전용 현장 수음은 없다. 두 회차를 담은 1.9 녹화에서 철판과 셔터가 촬영 경로에만 각 한 번 들린다. 철판 접촉과 소리 차이는 한 프레임 이내이며 셔터는 입력 뒤 150ms 안에 재생됐다."
     },
     "E10-VO": {
       "title": "사라지기 전에 남기는 것 · 음성",
@@ -2868,7 +2879,7 @@
         "AC-01",
         "AC-08"
       ],
-      "public_summary": "사라지기 전에 남기는 것 전편의 세 선택·지연 회상·실기기 무료 완주 증빙은 없다. 관련 첫날 장면의 로컬 회귀 근거는 있다."
+      "public_summary": "전달·철회·실패 후 재촬영과 저장 후 중복 요청을 로컬에서 시험했다. 새 의뢰의 세 구도와 실제 휴대폰 검수는 남았다."
     },
     "E11-S": {
       "title": "우산 한 자루의 방향 · 집필",
@@ -2884,7 +2895,7 @@
         "S-01",
         "S-03"
       ],
-      "public_summary": "현재의 오후 산책은 청계천 물빛·다리 그림자를 기억한다. 익선동 우산과 민준의 별도 이야기는 초안이다."
+      "public_summary": "청계천에서 본 물빛이나 다리 그림자에 맞춰 저녁 지우의 말과 이튿날 기록이 바뀐다. 익선동 우산과 민준의 이야기는 초안이다."
     },
     "E11-Q": {
       "title": "우산 한 자루의 방향 · 체험 구현",
@@ -3031,7 +3042,7 @@
         "S-02",
         "G-06"
       ],
-      "public_summary": "오전 만남과 오후 납품·산책이 저녁 본문에 남는다. 기존 지우 인사 음성은 공통이고 신규 관계 대사는 초안이다."
+      "public_summary": "오전 대면 여부를 기억하고 오후에 본 손목·물빛·그림자에 맞춰 지우가 말한다. 다음 날 같은 기억을 한 줄로 남길 수 있다. 2·3박 책갈피에는 오후를 기억한 지우의 메시지가 남는다."
     },
     "E12-Q": {
       "title": "저녁의 빈자리 · 체험 구현",
@@ -3126,7 +3137,7 @@
       ],
       "priority": "P0",
       "status": "in_progress",
-      "design": "draft",
+      "design": "reviewed",
       "classification": "partial",
       "requirements": [
         "A-02",
@@ -3134,7 +3145,7 @@
         "M-03",
         "Q-03"
       ],
-      "public_summary": "오후 사진·물빛·그림자에 따라 저녁 본문은 달라진다. 이번 독립 검수 두 경로에서 공통 KO 음성 파일이 재생됐고 분기 회상 녹음은 없다."
+      "public_summary": "손목·물빛·다리 그림자에 한국어 합성 음성 세 개와 영·한 자막 여섯 개를 연결했다. 손목과 물빛 경로에서 다른 음성이 재생된 뒤 환경음이 시작된다. 실기기 청취와 상업 이용 검수는 남았다."
     },
     "E12-T": {
       "title": "저녁의 빈자리 · 통합 플레이 검수",
@@ -3160,7 +3171,7 @@
         "AC-01",
         "AC-08"
       ],
-      "public_summary": "저녁의 빈자리 전편의 세 선택·지연 회상·실기기 무료 완주 증빙은 없다. 관련 첫날 장면의 로컬 회귀 근거는 있다."
+      "public_summary": "사진을 건넨 날과 물빛을 따라간 날의 저녁 음성 및 아침 기록을 독립 검수했다. 관계별 세 선택과 실기기 검수는 남았다."
     },
     "E13-S": {
       "title": "밤의 인화실 · 집필",
@@ -4597,7 +4608,7 @@
         "P-01",
         "G-09"
       ],
-      "public_summary": "첫날 개인 일기·무료 종료·다음 아침은 플레이된다. 기념 사진이나 한 문장을 대표 기억으로 고르는 결산 대사는 초안이다."
+      "public_summary": "마지막 일기를 쓰고 잠들면 전날의 기억에 따라 아침에 쓸 문장이 달라진다. 여행 전체에서 대표 장면을 고르는 결산 대사는 기획 단계다."
     },
     "E23-Q": {
       "title": "내가 기억하는 서울 · 체험 구현",
@@ -4632,7 +4643,7 @@
       ],
       "priority": "P1",
       "status": "in_progress",
-      "design": "draft",
+      "design": "reviewed",
       "classification": "partial",
       "requirements": [
         "M-01",
@@ -4640,7 +4651,7 @@
         "M-03",
         "Q-03"
       ],
-      "public_summary": "현재 서버 수집 인화와 여권이 있다. 여행별 사진/일기/필름의 두 방향 결과 편집은 없다."
+      "public_summary": "밤 일기와 이튿날 창가 컵 원판 두 장을 추가했다. 소유한 사진·일기를 조합하는 가로·세로 여행 앨범은 남았다."
     },
     "E23-V": {
       "title": "내가 기억하는 서울 · 영상",
@@ -4764,7 +4775,7 @@
         "M-03",
         "Q-03"
       ],
-      "public_summary": "기존 다음날 시작은 단순 배경 SVG다. 4일차 아침·엽서 가게·유나 그림은 없다."
+      "public_summary": "둘째 날의 숙소 세 곳과 쉼방 장면을 참고할 수 있다. 넷째 날 아침 골목·엽서 가게·유나의 원판은 남았다."
     },
     "E24-V": {
       "title": "다시 열릴 문 · 영상",
@@ -4806,7 +4817,7 @@
         "A-04",
         "Q-03"
       ],
-      "public_summary": "나흘째 아침 가상 엽서 가게의 거리 공간음이 없다. 마지막 문 닫힘과 바퀴가 문턱을 넘는 새 단발은 없다."
+      "public_summary": "게스트하우스·한옥·호텔의 기존 환경음을 이튿날 아침에 사용한다. 나흘째 엽서 가게 환경음은 제작 전이다. 마지막 문 닫힘과 바퀴가 문턱을 넘는 새 단발은 없다."
     },
     "E24-VO": {
       "title": "다시 열릴 문 · 음성",
@@ -4870,7 +4881,7 @@
         "AC-04",
         "AC-06"
       ],
-      "public_summary": "서버가 게임머니 잔액·중복 영수증·경합을 검증하고 의뢰 전달 시 한 번 지급한다."
+      "public_summary": "같은 전달을 다시 요청하거나 저장한 게임을 열어도 서버에 의뢰비 입금 한 건과 인화 한 장만 남는다."
     },
     "SYS02": {
       "title": "포만감·체력·숙박",
@@ -4889,7 +4900,7 @@
         "G-08",
         "AC-03"
       ],
-      "public_summary": "체력, 음식 구매, 무료 휴식과 숙소 예약은 있다. 포만감·박수별 숙박 계산은 없다."
+      "public_summary": "첫 숙소 선택을 유지하고 추가 숙박비 없이 밤을 보낸다. 돈과 체력이 없어도 쉼방과 무료 아침 행동이 열린다. 포만감과 연박 결산은 남았다."
     },
     "SYS03": {
       "title": "XP·스킬 해금·의뢰 보상",
@@ -4908,7 +4919,7 @@
         "T-03",
         "AC-04"
       ],
-      "public_summary": "사진·한국어 능력, 경험치와 기본 레벨이 오른다. 요리·음악·크리에이터 등급별 의뢰 해금은 없다."
+      "public_summary": "시장 인화 전달로 여행 경험치 18과 사진 기술 6이 오른다. 촬영 실력에 따른 후속 의뢰와 요리·음악·크리에이터 등급 해금은 남았다."
     },
     "SYS04": {
       "title": "Travel Credits·상품 권한",
@@ -5103,7 +5114,7 @@
         "AC-09",
         "AC-10"
       ],
-      "public_summary": "첫날 두 일정·경계 시각·빈 지갑·중복 보상이 시험된다. 2~4일 다일 전이 회귀는 없다."
+      "public_summary": "첫날 전달·산책에서 밤을 지나 무료 아침까지 저장과 재개를 시험했다. 두 번째 숙박부터 나흘째까지는 자동 회귀가 없다."
     },
     "SYS14": {
       "title": "iOS/Android 실기기",
@@ -5330,16 +5341,16 @@
       "day": -1,
       "depends_on": [],
       "priority": "P1",
-      "status": "in_progress",
+      "status": "verified",
       "design": "reviewed",
-      "classification": "partial",
+      "classification": "existing",
       "requirements": [
         "G-06",
         "G-07",
         "G-08",
         "U-02"
       ],
-      "public_summary": "HUD·여권에서 잔액과 의뢰 보상을 본다. 지갑·XP·진행 의뢰를 아우르는 화면은 일부다."
+      "public_summary": "광장시장 의뢰가 끝나면 화면에서 바뀐 잔액과 +10,000 게임원·+18 XP를 읽는다. 다시 연 여권에는 받은 시각과 보상이 한 건 남는다."
     },
     "UI07": {
       "title": "Passport",
@@ -5357,7 +5368,7 @@
         "T-02",
         "AC-06"
       ],
-      "public_summary": "회차별 여권과 수집·저장 복원은 동작한다. 계정 통합 앨범·회차 비교는 없다."
+      "public_summary": "여권에서 인화와 받은 보상을 다시 확인한다. 청계천으로 간 날은 산책 기억이 남는다. 수첩에서 다른 회차의 기록도 볼 수 있다. 계정 통합 앨범과 사진 나란히 비교는 남았다."
     },
     "UI08": {
       "title": "Life",
@@ -7121,7 +7132,7 @@
         "SYS09",
         "SYS13"
       ],
-      "scope_note": ""
+      "scope_note": "최초 데모는 35노드로 원안의 20~35개 범위를 충족했다. 서울 1.9는 이튿날 기록과 책갈피 2개를 추가해 총 37노드를 검사했다."
     },
     "AC-06": {
       "title": "저장·재시도",
@@ -7728,6 +7739,7 @@
       "anchor": "D16",
       "return_to": "D18",
       "runtime_nodes": [
+        "P04",
         "I01",
         "N01",
         "N02"
@@ -8133,7 +8145,10 @@
         "M05",
         "M09",
         "N01",
-        "N04"
+        "N04",
+        "E01",
+        "DAY2",
+        "B01"
       ],
       "story_task": "E10-S",
       "quest_task": "E10-Q",
@@ -8212,7 +8227,7 @@
         "sfx": {
           "task_id": "E10-A",
           "status": "verified_local",
-          "summary": "시범 접촉은 26/24초, 합성 어택 1.083500초. 192ms 셔터는 촬영 입력 소유이며 독립 두 경로 검수에서 15/19ms 시작과 산책에서 이 폴리 0회가 확인됐다.",
+          "summary": "두 회차를 담은 1.9 녹화에서 철판과 셔터가 촬영 경로에만 각 한 번 들린다. 철판 접촉과 소리 차이는 한 프레임 이내이며 셔터는 입력 뒤 150ms 안에 재생됐다.",
           "rights": {
             "game": "local_demo",
             "promotion": "needs_review",
@@ -8239,7 +8254,11 @@
       "return_to": "D27",
       "runtime_nodes": [
         "M09",
-        "N01"
+        "N01",
+        "N04",
+        "E01",
+        "DAY2",
+        "B01"
       ],
       "story_task": "E11-S",
       "quest_task": "E11-Q",
@@ -8342,7 +8361,11 @@
         "N05",
         "N02",
         "N03",
-        "N04"
+        "N04",
+        "E01",
+        "DAY2",
+        "B01",
+        "B02"
       ],
       "story_task": "E12-S",
       "quest_task": "E12-Q",
@@ -8394,8 +8417,8 @@
         },
         "voice": {
           "task_id": "E12-VO",
-          "status": "partial",
-          "summary": "오후 사진·물빛·그림자에 따라 저녁 본문은 달라진다. 이번 독립 검수 두 경로에서 공통 KO 음성 파일이 재생됐고 분기 회상 녹음은 없다.",
+          "status": "verified_local",
+          "summary": "손목·물빛·다리 그림자에 한국어 합성 음성 세 개와 영·한 자막 여섯 개를 연결했다. 손목과 물빛 경로에서 다른 음성이 재생된 뒤 환경음이 시작된다. 실기기 청취와 상업 이용 검수는 남았다.",
           "rights": {
             "game": "local_demo",
             "promotion": "needs_review",
@@ -9308,6 +9331,7 @@
       "anchor": "D65",
       "return_to": "D69",
       "runtime_nodes": [
+        "P04",
         "N02",
         "N04",
         "END"
@@ -9415,7 +9439,9 @@
         "E01",
         "END",
         "DAY2",
-        "EXTRA"
+        "EXTRA",
+        "B01",
+        "B02"
       ],
       "story_task": "E23-S",
       "quest_task": "E23-Q",
@@ -9450,7 +9476,7 @@
         "image": {
           "task_id": "E23-I",
           "status": "partial",
-          "summary": "현재 서버 수집 인화와 여권이 있다. 여행별 사진/일기/필름의 두 방향 결과 편집은 없다.",
+          "summary": "밤 일기와 이튿날 창가 컵 원판 두 장을 추가했다. 소유한 사진·일기를 조합하는 가로·세로 여행 앨범은 남았다.",
           "rights": {
             "game": "local_demo",
             "promotion": "needs_review",
@@ -9549,7 +9575,7 @@
         "image": {
           "task_id": "E24-I",
           "status": "reference_only",
-          "summary": "기존 다음날 시작은 단순 배경 SVG다. 4일차 아침·엽서 가게·유나 그림은 없다.",
+          "summary": "둘째 날의 숙소 세 곳과 쉼방 장면을 참고할 수 있다. 넷째 날 아침 골목·엽서 가게·유나의 원판은 남았다.",
           "rights": {
             "game": "local_demo",
             "promotion": "needs_review",
@@ -9578,12 +9604,12 @@
         },
         "ambience": {
           "task_id": "E24-A",
-          "status": "unmade",
-          "summary": "나흘째 아침 가상 엽서 가게의 거리 공간음이 없다.",
+          "status": "reference_only",
+          "summary": "게스트하우스·한옥·호텔의 기존 환경음을 이튿날 아침에 사용한다. 나흘째 엽서 가게 환경음은 제작 전이다.",
           "rights": {
-            "game": "no_asset",
-            "promotion": "no_asset",
-            "player_export": "no_asset"
+            "game": "local_demo",
+            "promotion": "needs_review",
+            "player_export": "needs_review"
           }
         },
         "sfx": {
@@ -9718,7 +9744,9 @@
       "task_id": "G-D14",
       "runtime_nodes": [
         "T04",
-        "H04"
+        "H04",
+        "N04",
+        "DAY2"
       ]
     },
     {
@@ -9857,6 +9885,7 @@
       "task_id": "G-D28",
       "runtime_nodes": [
         "N01",
+        "N05",
         "N02",
         "N03",
         "N04"
@@ -9889,6 +9918,8 @@
       "task_id": "G-D40",
       "runtime_nodes": [
         "DAY2",
+        "B01",
+        "B02",
         "END"
       ]
     },
@@ -10074,6 +10105,8 @@
       "task_id": "G-END0",
       "runtime_nodes": [
         "E01",
+        "B01",
+        "B02",
         "END"
       ]
     },
@@ -10470,8 +10503,8 @@
       "source": "D28",
       "target": "D30",
       "label": "숙소로 돌아가기",
-      "relation": "candidate",
-      "runtime_action": "n04-1"
+      "relation": "matched",
+      "runtime_action": "n03-rest"
     },
     {
       "id": "D29.1",
@@ -10486,7 +10519,7 @@
       "source": "D30",
       "target": "D40",
       "label": "기본 숙박·아침",
-      "relation": "candidate",
+      "relation": "matched",
       "runtime_action": "e01-2"
     },
     {
@@ -10502,8 +10535,8 @@
       "source": "D40",
       "target": "END0",
       "label": "1박2일 여행 마치기",
-      "relation": "no_equivalent",
-      "runtime_action": null
+      "relation": "matched",
+      "runtime_action": "morning-checkout"
     },
     {
       "id": "D40.2",
@@ -10997,30 +11030,29 @@
   "priorities": [
     {
       "tasks": [
-        "G-D24",
-        "E10-Q",
-        "SYS03",
-        "UI06"
-      ],
-      "action": "시장 사진 전달 시 게임원 수입·사진 XP를 함께 읽고 복원 후에도 한 번만 수령한다."
-    },
-    {
-      "tasks": [
-        "G-D27",
-        "E12-S",
-        "E12-VO",
-        "E12-T"
-      ],
-      "action": "사진을 건넨 길과 개울로 간 길의 저녁 회상을 분기별 음성·자막과 대조한다."
-    },
-    {
-      "tasks": [
-        "G-D30",
         "G-D40",
-        "SYS02",
+        "G-D41",
+        "G-D42",
+        "G-D43",
         "SYS13"
       ],
-      "action": "숙소에서 저장한 뒤 다음 아침 무료 행동 하나를 끝낸다. 1박 종료와 다박 계속을 각각 검수한다."
+      "action": "아침 책갈피에서 다음 목적지를 고르고 직접 활동한 뒤 합류한다. 1박 체크아웃과 2·3박 계속을 구별해 다시 연다."
+    },
+    {
+      "tasks": [
+        "G-D24",
+        "E10-Q",
+        "SYS03"
+      ],
+      "action": "두 번째 촬영 의뢰에서 구도와 경험치에 따라 다른 반응과 해금이 생기는지, 재촬영·포기·무료 경로에서 지급이 정확한지 확인한다."
+    },
+    {
+      "tasks": [
+        "E12-VO",
+        "SYS14",
+        "SYS16"
+      ],
+      "action": "실제 휴대폰에서 두 저녁의 음성과 자막을 대조한다. 동의한 해외 첫 플레이어가 전날의 선택을 설명하고 다음 아침을 자발적으로 여는지 관찰한다."
     }
   ],
   "decisions": [
@@ -11036,8 +11068,8 @@
     "retention_d7": null,
     "purchase_interest": null,
     "share_acquisitions": null,
-    "test_mode": "두 새 게스트로 독립 Edge 플레이. 에이전트 관찰과 자동 회귀는 해외 사용자 표본에서 제외한다.",
-    "economic_result": "두 회차의 저녁 잔액은 사진 전달 480,000 게임원과 자유 일정 470,000 게임원이었다. 현금 수입과 구매는 측정하지 않았다."
+    "test_mode": "독립 검수자가 같은 오전 일정에서 출발한 두 게스트를 Edge로 조작했다. 에이전트와 자동 시험은 이용자 표본에서 제외했다.",
+    "economic_result": "같은 오전을 보낸 두 게스트가 둘째 날 아침에 여권을 다시 열었다. 사진을 건넨 쪽은 480,000 게임원·48 XP와 의뢰 영수증 1건, 청계천 물빛을 따라간 쪽은 470,000 게임원·30 XP와 의뢰 영수증 0건이었다."
   },
   "phase_external_spend_usd": 0
 }
